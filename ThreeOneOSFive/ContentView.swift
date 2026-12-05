@@ -311,6 +311,7 @@ struct VideoSplashView: View {
                     GameCard(title: "AIM") { playingSlot = "aim" }
                     GameCard(title: "HOLOGRAM") { playingSlot = "hologram" }
                     GameCard(title: "SKIN") { playingSlot = "skin" }
+                    GameCard(title: "MISC") { playingSlot = "misc" }
                 }
                 .padding(.horizontal, 24)
             }
